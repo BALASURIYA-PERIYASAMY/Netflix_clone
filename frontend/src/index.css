@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#141414] text-white overflow-x-hidden m-0 p-0 select-none antialiased;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .netflix-gradient-bottom {
+    background: linear-gradient(180deg, transparent, rgba(37, 37, 37, 0.61), #141414);
+  }
+
+  .netflix-gradient-left {
+    background: linear-gradient(90deg, #141414 0%, rgba(20, 20, 20, 0.8) 20%, transparent 100%);
+  }
+
+  .text-shadow-netflix {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.45);
+  }
+
+  .glass-panel {
+    @apply bg-[#181818] border border-[#333] backdrop-blur-md;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
